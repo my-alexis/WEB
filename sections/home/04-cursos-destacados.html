@@ -1,5 +1,5 @@
 <style>
-    .nh-courses-section { padding: 55px 8%; background: #FFFFFF; text-align: center; }
+    .nh-courses-section { width: 75%; max-width: 75vw; margin: 0 auto; padding: 55px 0; background: #FFFFFF; text-align: center; }
     .nh-courses-section, .nh-courses-section * { font-family: 'Poppins', sans-serif !important; box-sizing: border-box; }
     .nh-courses-title {
         margin: 0 0 48px;
@@ -53,16 +53,16 @@
     .nh-cc-dots { display: flex; justify-content: center; gap: 10px; margin-top: 28px; }
     .nh-cc-dot { width: 10px; height: 10px; border: 0; border-radius: 50%; background: #C9C8DD; cursor: pointer; }
     .nh-cc-dot.is-active { background: var(--nh-azul, #2b2a6e); transform: scale(1.25); }
-    .nh-search-container { max-width: 900px; margin: 40px auto 0; display: flex; flex-direction: column; gap: 20px; }
-    .nh-search-box { position: relative; width: 100%; }
+    .nh-search-container { width: 100%; max-width: none; margin: 40px auto 0; display: flex; flex-direction: column; gap: 20px; }
+    .nh-search-box {width: 100%; }
     .nh-search-input {
-        width: 100%; padding: 14px 50px 14px 24px; border: 1.5px solid #2b2a6e;
+        width: 75%; padding: 14px 50px 14px 24px; border: 1.5px solid #2b2a6e;
         border-radius: 50px; font-size: 0.85rem; font-weight: 600; color: #2b2a6e; outline: none; background: #FFFFFF;
     }
     .nh-search-input::placeholder { color: #2b2a6e; text-transform: uppercase; opacity: 0.8; }
     .nh-search-btn { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; }
     .nh-search-btn svg { width: 22px; height: 22px; stroke: #2b2a6e; stroke-width: 2.2; fill: none; }
-    .nh-action-buttons { display: flex; justify-content: flex-end; gap: 16px; }
+    .nh-action-buttons { width: 87%; display: flex; justify-content: flex-end; gap: 16px; }
     .nh-action-btn {
         padding: 12px 24px; border-radius: 8px; background: #2b2a6e; color: #FFFFFF;
         font-size: 0.75rem; font-weight: 700; text-transform: uppercase; text-decoration: none;
