@@ -1,0 +1,349 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+    /* RESET AISLADO */
+    :where(.nhi-section) *,
+    :where(.nhi-section) *::before,
+    :where(.nhi-section) *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* SECCIÓN PRINCIPAL */
+    .nhi-section {
+        box-sizing: border-box;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 25px 20px 35px;
+        background: #ffffff;
+        color: #2b2a6e;
+    }
+
+    /* CONTENEDOR GENERAL */
+    .nhi-section .nhi-inner {
+        width: 75%;
+        max-width: 1100px;
+        min-width: 0;
+        margin: 0 auto;
+    }
+
+    /* TÍTULO */
+    .nhi-section .nhi-heading {
+        margin-bottom: 1px;
+        color: #2b2a6e;
+        font-size: clamp(26px, 3vw, 34px);
+        font-weight: 800;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    /* CONTENEDOR DE IMAGEN */
+    .nhi-section .nhi-banner {
+        position: relative;
+        width: 80%;
+        max-width: 100%;
+        min-width: 0;
+        margin: -100px auto 0;
+        line-height: 0;
+    }
+
+    /* IMAGEN ORIGINAL */
+    .nhi-section .nhi-background {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    /* LISTA DE ETIQUETAS */
+    .nhi-section .nhi-list {
+        position: absolute;
+        top: 60%;
+        left: 8.5%;
+        transform: translateY(-50%);
+
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+
+        width: 43%;
+        min-width: 0;
+    }
+
+    /* TARJETAS */
+    .nhi-section .nhi-item {
+        display: flex;
+        align-items: center;
+
+        width: 100%;
+        min-width: 0;
+        min-height: 52px;
+
+        padding: 8px 12px;
+
+        background: #ffffff;
+        border-radius: 9px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+    }
+
+    /* ESPACIO RESERVADO PARA CHECK */
+    .nhi-section .nhi-icon-space {
+        flex: 0 0 35px;
+        width: 35px;
+        height: 35px;
+    }
+
+    /* SEPARADOR */
+    .nhi-section .nhi-divider {
+        align-self: stretch;
+        flex: 0 0 2px;
+        width: 2px;
+        min-height: 34px;
+        margin: 0 12px;
+        background: #efa34e;
+    }
+
+    .nhi-section .nhi-check {
+        display: block;
+        flex: 0 0 35px;
+        width: 35px;
+        height: 35px;
+        object-fit: contain;
+    }
+
+    /* TEXTO */
+    .nhi-section .nhi-text {
+        flex: 1;
+        min-width: 0;
+        color: #29285f;
+        font-size: clamp(12px, 1.1vw, 14px);
+        font-weight: 600;
+        line-height: 1.25;
+    }
+
+    /* MENSAJE INFERIOR */
+    .nhi-section .nhi-note {
+        position: absolute;
+        left: 8.5%;
+        bottom: 7%;
+
+        display: flex;
+        align-items: stretch;
+        gap: 9px;
+
+        width: 43%;
+        min-width: 0;
+    }
+
+    .nhi-section .nhi-note-line {
+        flex: 0 0 2px;
+        width: 2px;
+        background: #ffffff;
+    }
+
+    .nhi-section .nhi-note-text {
+        color: #ffffff;
+        font-size: clamp(11px, 1vw, 13px);
+        font-weight: 600;
+        font-style: italic;
+        line-height: 1.3;
+    }
+
+    /* TABLETS */
+    @media (max-width: 1024px) {
+
+        .nhi-section {
+            padding: 30px 18px;
+        }
+
+        .nhi-section .nhi-inner {
+            width: 90%;
+        }
+
+        .nhi-section .nhi-banner {
+            width: 90%;
+        }
+
+        .nhi-section .nhi-heading {
+            margin-bottom: 30px;
+        }
+
+        .nhi-section .nhi-list {
+            top: 60%;
+            left: 8%;
+            width: 44%;
+            gap: 7px;
+        }
+
+        .nhi-section .nhi-item {
+            min-height: 46px;
+            padding: 6px 8px;
+        }
+
+        .nhi-section .nhi-icon-space {
+            flex-basis: 30px;
+            width: 30px;
+            height: 30px;
+        }
+
+        .nhi-section .nhi-divider {
+            margin: 0 9px;
+        }
+
+        .nhi-section .nhi-text {
+            font-size: 12px;
+        }
+
+        .nhi-section .nhi-note {
+            left: 8%;
+            width: 44%;
+        }
+    }
+
+    /* MÓVILES */
+    @media (max-width: 600px) {
+
+        .nhi-section {
+            padding: 25px 12px 30px;
+        }
+
+        .nhi-section .nhi-inner {
+            width: 100%;
+        }
+
+        .nhi-section .nhi-heading {
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .nhi-section .nhi-banner {
+            width: 100%;
+        }
+
+        .nhi-section .nhi-list {
+            top: 60%;
+            left: 6%;
+            width: 47%;
+            gap: 5px;
+        }
+
+        .nhi-section .nhi-item {
+            min-height: 0;
+            padding: 5px 6px;
+            border-radius: 6px;
+        }
+
+        .nhi-section .nhi-icon-space {
+            flex-basis: 22px;
+            width: 22px;
+            height: 22px;
+        }
+
+        .nhi-section .nhi-divider {
+            flex-basis: 1px;
+            width: 1px;
+            min-height: 22px;
+            margin: 0 6px;
+        }
+
+        .nhi-section .nhi-text {
+            font-size: 9px;
+            line-height: 1.2;
+        }
+
+        .nhi-section .nhi-note {
+            left: 6%;
+            bottom: 6%;
+            width: 47%;
+            gap: 6px;
+        }
+
+        .nhi-section .nhi-note-line {
+            flex-basis: 1px;
+            width: 1px;
+        }
+
+        .nhi-section .nhi-note-text {
+            font-size: 8px;
+        }
+    }
+</style>
+
+<section id="nhi-publico-objetivo" class="nhi-section">
+
+    <div class="nhi-inner">
+
+        <h2 class="nhi-heading">
+            ¿Para quién es este curso?
+        </h2>
+
+        <div class="nhi-banner">
+
+            <img class="nhi-background"
+                src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/Group%201.png?ver=naAO6UPF6QvJE7hHUy0Xhw%3d%3d"
+                alt="Profesional utilizando una laptop en una oficina">
+
+            <div class="nhi-list">
+
+                <div class="nhi-item">
+                    <img class="nhi-check"
+                        src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/Checks.png?ver=tKFzHc5fGCvvRvIOW64tkw%3d%3d"
+                        alt="Check naranja">
+                    <span class="nhi-divider"></span>
+                    <p class="nhi-text">
+                        Profesionales y personal administrativo
+                    </p>
+                </div>
+
+                <div class="nhi-item">
+                    <img class="nhi-check"
+                        src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/Checks.png?ver=tKFzHc5fGCvvRvIOW64tkw%3d%3d"
+                        alt="Check naranja">
+                    <span class="nhi-divider"></span>
+                    <p class="nhi-text">
+                        Líderes y responsables de equipos
+                    </p>
+                </div>
+
+                <div class="nhi-item">
+                    <img class="nhi-check"
+                        src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/Checks.png?ver=tKFzHc5fGCvvRvIOW64tkw%3d%3d"
+                        alt="Check naranja">
+                    <span class="nhi-divider"></span>
+                    <p class="nhi-text">
+                        Analistas y usuarios de Microsoft 365
+                    </p>
+                </div>
+
+                <div class="nhi-item">
+                    <img class="nhi-check"
+                        src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/Checks.png?ver=tKFzHc5fGCvvRvIOW64tkw%3d%3d"
+                        alt="Check naranja">
+                    <span class="nhi-divider"></span>
+                    <p class="nhi-text">
+                        Profesionales que quieren empezar con IA
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="nhi-note">
+                <span class="nhi-note-line"></span>
+                <p class="nhi-note-text">
+                    No necesitas conocimientos técnicos avanzados.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

@@ -1,0 +1,285 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:where(.nhh-section) *,
+:where(.nhh-section) *::before,
+:where(.nhh-section) *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nhh-section {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 20px 20px 30px;
+    background: #ffffff;
+    color: #2b2a6e;
+}
+
+.nhh-section .nhh-inner {
+    width: 85%;
+    max-width: none;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.nhh-section .nhh-title {
+    margin-bottom: 35px;
+    color: #2b2a6e;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 800;
+    line-height: 1.15;
+    text-align: center;
+}
+
+/* CUADRÍCULA */
+.nhh-section .nhh-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 22px;
+    width: 100%;
+    max-width: 620px;
+    min-width: 0;
+    margin: 0 auto 24px;
+}
+
+/* TARJETA */
+.nhh-section .nhh-card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 0.8;
+    border-radius: 8px;
+}
+
+/* IMAGEN ORIGINAL */
+.nhh-section .nhh-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-fit: fill;
+}
+
+/* TEXTO SOBRE LA IMAGEN */
+.nhh-section .nhh-card-content {
+    position: absolute;
+    left: 9%;
+    right: 7%;
+    bottom: 9%;
+    min-width: 0;
+    color: #ffffff;
+}
+
+.nhh-section .nhh-card-title {
+    margin-bottom: 2px;
+    color: #ffffff;
+    font-size: clamp(16px, 1.8vw, 19px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.nhh-section .nhh-card-description {
+    color: #ffffff;
+    font-size: clamp(11px, 1.15vw, 13px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* TEXTO INFERIOR */
+.nhh-section .nhh-footer {
+    display: flex;
+    align-items: stretch;
+    gap: 11px;
+    width: 100%;
+    max-width: 620px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.nhh-section .nhh-footer-line {
+    flex: 0 0 2px;
+    width: 2px;
+    background: #f2a34e;
+}
+
+.nhh-section .nhh-footer-text {
+    min-width: 0;
+    color: #323063;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.nhh-section .nhh-footer-text strong {
+    font-weight: 700;
+}
+
+/* TABLETS */
+@media (max-width: 1024px) {
+    .nhh-section {
+        padding: 30px 20px;
+    }
+
+    .nhh-section .nhh-inner {
+        max-width: 700px;
+    }
+
+    .nhh-section .nhh-grid {
+        gap: 20px;
+        max-width: 580px;
+    }
+
+    .nhh-section .nhh-card-title {
+        font-size: 14px;
+    }
+
+    .nhh-section .nhh-card-description {
+        font-size: 10px;
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 600px) {
+    .nhh-section {
+        padding: 28px 16px 30px;
+    }
+
+    .nhh-section .nhh-title {
+        font-size: 23px;
+        margin-bottom: 28px;
+    }
+
+    .nhh-section .nhh-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 14px;
+        max-width: 430px;
+    }
+
+    .nhh-section .nhh-card-title {
+        font-size: 13px;
+    }
+
+    .nhh-section .nhh-card-description {
+        font-size: 10px;
+    }
+
+    .nhh-section .nhh-footer {
+        max-width: 430px;
+    }
+
+    .nhh-section .nhh-footer-text {
+        font-size: 12px;
+    }
+}
+</style>
+
+<section id="nhh-herramientas-copilot" class="nhh-section">
+    <div class="nhh-inner">
+
+        <h2 class="nhh-title">
+            Copilot aplicado a tus<br>
+            herramientas de trabajo
+        </h2>
+
+        <div class="nhh-grid">
+
+            <!-- WORD -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20word.png?ver=wniF50ZhOYE_Wmot6LHYiQ%3d%3d"
+                     alt="Tarjeta gráfica de Word">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">Word</h3>
+                    <p class="nhh-card-description">
+                        Crea y mejora documentos con IA.
+                    </p>
+                </div>
+            </article>
+
+            <!-- EXCEL -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20excel.png?ver=LjIep816ZH1bOAGMp0HaYw%3d%3d"
+                     alt="Tarjeta gráfica de Excel">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">Excel</h3>
+                    <p class="nhh-card-description">
+                        Analiza datos y genera insights.
+                    </p>
+                </div>
+            </article>
+
+            <!-- POWERPOINT -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20powerpoint.png?ver=QA9dBt8xwjWBQLOG7-CphA%3d%3d"
+                     alt="Tarjeta gráfica de PowerPoint">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">PowerPoint</h3>
+                    <p class="nhh-card-description">
+                        Crea presentaciones con mayor rapidez.
+                    </p>
+                </div>
+            </article>
+
+            <!-- OUTLOOK -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20outlook.png?ver=Lfw7-DRjnze9AwmL68O8RA%3d%3d"
+                     alt="Tarjeta gráfica de Outlook">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">Outlook</h3>
+                    <p class="nhh-card-description">
+                        Resume, redacta y organiza correos.
+                    </p>
+                </div>
+            </article>
+
+            <!-- TEAMS -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20teams.png?ver=Bt7EWqdq7BhciCaB_fnKVQ%3d%3d"
+                     alt="Tarjeta gráfica de Teams">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">Teams</h3>
+                    <p class="nhh-card-description">
+                        Resume reuniones y genera acciones.
+                    </p>
+                </div>
+            </article>
+
+            <!-- PROMPTING -->
+            <article class="nhh-card">
+                <img class="nhh-image"
+                     src="https://www.newhorizons.edu.pe/Portals/6/PORTAL%202027/LANDING/IA%20CON%20MICROSOFT%20COPILOT%20Y%20HERRAMIENTAS%20M365/logo%20AI.png?ver=eBPTyYFY2RwAnDhQ437oxA%3d%3d"
+                     alt="Tarjeta gráfica de Prompting">
+                <div class="nhh-card-content">
+                    <h3 class="nhh-card-title">Prompting</h3>
+                    <p class="nhh-card-description">
+                        Crea prompts más efectivos y precisos.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- TEXTO COMPLEMENTARIO -->
+        <div class="nhh-footer">
+            <span class="nhh-footer-line"></span>
+            <p class="nhh-footer-text">
+                <strong>Además aprenderás:</strong>
+                Prompt Engineering · IA responsable ·
+                Herramientas complementarias
+            </p>
+        </div>
+
+    </div>
+</section>
